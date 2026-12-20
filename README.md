@@ -11,15 +11,15 @@ Bu tayyor kutubxona emas, shunchaki mashqlarim va eslatmalarim.
 
 ## Reja
 
-- [ ] Big O
-- [ ] Array va string
-- [ ] Linked list
-- [ ] Stack va queue
-- [ ] Hash table
-- [ ] Recursion
-- [ ] Sorting va searching
-- [ ] Tree va graph
-- [ ] Dynamic programming
+- [ ] Big O → [`01_big_o/`](01_big_o/)
+- [ ] Array va string → [`02_array_string/`](02_array_string/)
+- [ ] Linked list → [`03_linked_list/`](03_linked_list/)
+- [ ] Stack va queue → [`04_stack_queue/`](04_stack_queue/)
+- [ ] Hash table → [`05_hash_table/`](05_hash_table/)
+- [ ] Recursion → [`06_recursion/`](06_recursion/)
+- [ ] Sorting va searching → [`07_sorting_searching/`](07_sorting_searching/)
+- [ ] Tree va graph → [`08_tree_graph/`](08_tree_graph/)
+- [ ] Dynamic programming → [`09_dp/`](09_dp/)
 
 ## Ishga tushirish
 
